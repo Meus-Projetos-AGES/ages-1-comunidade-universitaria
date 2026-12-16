@@ -1,0 +1,6 @@
+[submodule "comunidade-universitaria-front"]
+	path = comunidade-universitaria-front
+	url = https://github.com/Meus-Projetos-AGES/ages-1-comunidade-universitaria-front.git
+[submodule "comunidade-universitaria-back"]
+	path = comunidade-universitaria-back
+	url = https://github.com/Meus-Projetos-AGES/ages-1-comunidade-universitaria-back.git
